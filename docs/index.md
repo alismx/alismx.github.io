@@ -49,9 +49,9 @@ I'm Alis, a DevOps engineer passionate about open-source, cloud-native technolog
 
 ### 👯 Recent followers
 
+- [dbrrt](https://github.com/dbrrt)
 - [temptypo](https://github.com/temptypo)
 - [Dvurechensky](https://github.com/Dvurechensky)
-- [victorlanx](https://github.com/victorlanx)
 
 ### 📈 My certifications
 
